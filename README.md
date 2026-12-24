@@ -2,7 +2,7 @@
 
 An AI agent that searches the web, reads pages and writes short, structured research answers with source links. The model decides which tool to use and when.
 
-**Live demo:** _add your Streamlit link here_
+**Live demo:https://ai-research-assistant-agent-pyvaojwisv28xtpsxeus4g.streamlit.app
 
 ## Features
 
