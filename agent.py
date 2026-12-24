@@ -171,7 +171,7 @@ def run_agent(messages, web_mode=False, log=print):
     return answer
 
 
-# Terminal mode: runs only with "python agent.py"s
+# Terminal mode: runs only with "python agent.py"
 if __name__ == "__main__":
     while True:
         question = input("\nQuestion (or 'exit'): ").strip()
